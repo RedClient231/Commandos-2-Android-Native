@@ -1,0 +1,40 @@
+# Build outputs & packaged APKs
+build/
+dist/
+*.apk
+*.apk.idsig
+*.so
+*.o
+*.a
+*.exe
+*.dll
+
+# Signing keys (NEVER commit)
+*.jks
+*.keystore
+
+# Statically lifted binary shards (generated locally from your own comm2.exe)
+src/lifted/
+
+# Copyrighted Commandos 2 game data (users supply their own GOG/Steam copy)
+*.PCK
+*.pck
+*.Y64
+*.y64
+*.pop
+*.POP
+*.DAT
+*.dat
+*.CFG
+*.cfg
+DATA/
+OUTPUT/
+
+# Third-party SDK downloads
+third_party/
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

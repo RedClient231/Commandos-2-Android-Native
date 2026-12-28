@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 JoyTxis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+LEGAL NOTICE & DISCLAIMER:
+This MIT License applies strictly to the original JoyTxis compatibility shims
+(Win32, DirectDraw 1 -> OpenGL ES 3.0 RGB565, DirectSound -> SDL2 Audio,
+DirectInput 7 -> SDL2/Touch, VFS, Official Cheats bridge), deterministic static
+binary lifting tools, Android wrapper (Comm2Activity), build scripts, and
+documentation in this repository.
+
+Commandos 2: Men of Courage is a trademark and copyrighted work of Pyro Studios
+and Kalypso Media Digital. This project is an independent fan/research port and
+is not affiliated with or endorsed by Pyro Studios or Kalypso Media.
+NO copyrighted game assets (.PCK, .Y64, .pop, audio files, or original Windows
+binaries such as comm2.exe) and NO pre-lifted binary code are included in this
+repository. You must supply files from your own legally owned PC copy of
+Commandos 2: Men of Courage (GOG, Steam, or retail CD).

@@ -1,0 +1,834 @@
+{
+  "0xbaa728": [
+    "ADVAPI32.dll",
+    "RegQueryInfoKeyA"
+  ],
+  "0xbaa72c": [
+    "ADVAPI32.dll",
+    "RegCloseKey"
+  ],
+  "0xbaa730": [
+    "ADVAPI32.dll",
+    "RegEnumValueA"
+  ],
+  "0xbaa734": [
+    "ADVAPI32.dll",
+    "RegOpenKeyExA"
+  ],
+  "0xbaa764": [
+    "COMCTL32.dll",
+    "InitCommonControls"
+  ],
+  "0xbaa794": [
+    "DDRAW.dll",
+    "DirectDrawCreate"
+  ],
+  "0xbaa7c4": [
+    "DINPUT.dll",
+    "DirectInputCreateEx"
+  ],
+  "0xbaa7f4": [
+    "DPLAYX.dll",
+    "DirectPlayLobbyCreateA"
+  ],
+  "0xbaa824": [
+    "DSOUND.dll",
+    "DirectSoundCreate"
+  ],
+  "0xbaa854": [
+    "GDI32.dll",
+    "GetStockObject"
+  ],
+  "0xbaa858": [
+    "GDI32.dll",
+    "BitBlt"
+  ],
+  "0xbaa85c": [
+    "GDI32.dll",
+    "CreateFontIndirectA"
+  ],
+  "0xbaa860": [
+    "GDI32.dll",
+    "GetDeviceCaps"
+  ],
+  "0xbaa864": [
+    "GDI32.dll",
+    "GetObjectA"
+  ],
+  "0xbaa868": [
+    "GDI32.dll",
+    "StretchBlt"
+  ],
+  "0xbaa86c": [
+    "GDI32.dll",
+    "SetStretchBltMode"
+  ],
+  "0xbaa870": [
+    "GDI32.dll",
+    "DeleteObject"
+  ],
+  "0xbaa874": [
+    "GDI32.dll",
+    "SelectObject"
+  ],
+  "0xbaa878": [
+    "GDI32.dll",
+    "CreateSolidBrush"
+  ],
+  "0xbaa8b0": [
+    "IMM32.dll",
+    "ImmSetOpenStatus"
+  ],
+  "0xbaa8b4": [
+    "IMM32.dll",
+    "ImmGetContext"
+  ],
+  "0xbaa8e4": [
+    "KERNEL32.dll",
+    "GlobalUnlock"
+  ],
+  "0xbaa8e8": [
+    "KERNEL32.dll",
+    "GetTickCount"
+  ],
+  "0xbaa8ec": [
+    "KERNEL32.dll",
+    "GetCommandLineA"
+  ],
+  "0xbaa8f0": [
+    "KERNEL32.dll",
+    "GlobalAlloc"
+  ],
+  "0xbaa8f4": [
+    "KERNEL32.dll",
+    "GetFileAttributesA"
+  ],
+  "0xbaa8f8": [
+    "KERNEL32.dll",
+    "SetFileAttributesA"
+  ],
+  "0xbaa8fc": [
+    "KERNEL32.dll",
+    "GetLastError"
+  ],
+  "0xbaa900": [
+    "KERNEL32.dll",
+    "CreateMutexA"
+  ],
+  "0xbaa904": [
+    "KERNEL32.dll",
+    "GetModuleHandleA"
+  ],
+  "0xbaa908": [
+    "KERNEL32.dll",
+    "ReleaseMutex"
+  ],
+  "0xbaa90c": [
+    "KERNEL32.dll",
+    "QueryPerformanceCounter"
+  ],
+  "0xbaa910": [
+    "KERNEL32.dll",
+    "CopyFileA"
+  ],
+  "0xbaa914": [
+    "KERNEL32.dll",
+    "CreateEventA"
+  ],
+  "0xbaa918": [
+    "KERNEL32.dll",
+    "LocalFree"
+  ],
+  "0xbaa91c": [
+    "KERNEL32.dll",
+    "FormatMessageA"
+  ],
+  "0xbaa920": [
+    "KERNEL32.dll",
+    "CloseHandle"
+  ],
+  "0xbaa924": [
+    "KERNEL32.dll",
+    "SetCurrentDirectoryA"
+  ],
+  "0xbaa928": [
+    "KERNEL32.dll",
+    "GetCurrentDirectoryA"
+  ],
+  "0xbaa92c": [
+    "KERNEL32.dll",
+    "RaiseException"
+  ],
+  "0xbaa930": [
+    "KERNEL32.dll",
+    "GetStartupInfoA"
+  ],
+  "0xbaa934": [
+    "KERNEL32.dll",
+    "GetVersion"
+  ],
+  "0xbaa938": [
+    "KERNEL32.dll",
+    "QueryPerformanceFrequency"
+  ],
+  "0xbaa93c": [
+    "KERNEL32.dll",
+    "ExitProcess"
+  ],
+  "0xbaa940": [
+    "KERNEL32.dll",
+    "GetCurrentProcess"
+  ],
+  "0xbaa944": [
+    "KERNEL32.dll",
+    "EnterCriticalSection"
+  ],
+  "0xbaa948": [
+    "KERNEL32.dll",
+    "LeaveCriticalSection"
+  ],
+  "0xbaa94c": [
+    "KERNEL32.dll",
+    "HeapAlloc"
+  ],
+  "0xbaa950": [
+    "KERNEL32.dll",
+    "HeapFree"
+  ],
+  "0xbaa954": [
+    "KERNEL32.dll",
+    "GetLocalTime"
+  ],
+  "0xbaa958": [
+    "KERNEL32.dll",
+    "WideCharToMultiByte"
+  ],
+  "0xbaa95c": [
+    "KERNEL32.dll",
+    "GetTimeZoneInformation"
+  ],
+  "0xbaa960": [
+    "KERNEL32.dll",
+    "SetConsoleCtrlHandler"
+  ],
+  "0xbaa964": [
+    "KERNEL32.dll",
+    "CreateDirectoryA"
+  ],
+  "0xbaa968": [
+    "KERNEL32.dll",
+    "InterlockedDecrement"
+  ],
+  "0xbaa96c": [
+    "KERNEL32.dll",
+    "InterlockedIncrement"
+  ],
+  "0xbaa970": [
+    "KERNEL32.dll",
+    "FindFirstFileA"
+  ],
+  "0xbaa974": [
+    "KERNEL32.dll",
+    "FindNextFileA"
+  ],
+  "0xbaa978": [
+    "KERNEL32.dll",
+    "FindClose"
+  ],
+  "0xbaa97c": [
+    "KERNEL32.dll",
+    "FileTimeToLocalFileTime"
+  ],
+  "0xbaa980": [
+    "KERNEL32.dll",
+    "GetFullPathNameA"
+  ],
+  "0xbaa984": [
+    "KERNEL32.dll",
+    "GetDriveTypeA"
+  ],
+  "0xbaa988": [
+    "KERNEL32.dll",
+    "InitializeCriticalSection"
+  ],
+  "0xbaa98c": [
+    "KERNEL32.dll",
+    "DeleteCriticalSection"
+  ],
+  "0xbaa990": [
+    "KERNEL32.dll",
+    "FatalAppExitA"
+  ],
+  "0xbaa994": [
+    "KERNEL32.dll",
+    "TerminateProcess"
+  ],
+  "0xbaa998": [
+    "KERNEL32.dll",
+    "GetModuleFileNameA"
+  ],
+  "0xbaa99c": [
+    "KERNEL32.dll",
+    "HeapSize"
+  ],
+  "0xbaa9a0": [
+    "KERNEL32.dll",
+    "GetProcAddress"
+  ],
+  "0xbaa9a4": [
+    "KERNEL32.dll",
+    "UnhandledExceptionFilter"
+  ],
+  "0xbaa9a8": [
+    "KERNEL32.dll",
+    "GlobalLock"
+  ],
+  "0xbaa9ac": [
+    "KERNEL32.dll",
+    "FreeEnvironmentStringsA"
+  ],
+  "0xbaa9b0": [
+    "KERNEL32.dll",
+    "FreeEnvironmentStringsW"
+  ],
+  "0xbaa9b4": [
+    "KERNEL32.dll",
+    "GetEnvironmentStrings"
+  ],
+  "0xbaa9b8": [
+    "KERNEL32.dll",
+    "GetEnvironmentStringsW"
+  ],
+  "0xbaa9bc": [
+    "KERNEL32.dll",
+    "SetHandleCount"
+  ],
+  "0xbaa9c0": [
+    "KERNEL32.dll",
+    "GetStdHandle"
+  ],
+  "0xbaa9c4": [
+    "KERNEL32.dll",
+    "GetFileType"
+  ],
+  "0xbaa9c8": [
+    "KERNEL32.dll",
+    "GetCurrentThreadId"
+  ],
+  "0xbaa9cc": [
+    "KERNEL32.dll",
+    "TlsSetValue"
+  ],
+  "0xbaa9d0": [
+    "KERNEL32.dll",
+    "TlsAlloc"
+  ],
+  "0xbaa9d4": [
+    "KERNEL32.dll",
+    "TlsFree"
+  ],
+  "0xbaa9d8": [
+    "KERNEL32.dll",
+    "SetLastError"
+  ],
+  "0xbaa9dc": [
+    "KERNEL32.dll",
+    "TlsGetValue"
+  ],
+  "0xbaa9e0": [
+    "KERNEL32.dll",
+    "GetCurrentThread"
+  ],
+  "0xbaa9e4": [
+    "KERNEL32.dll",
+    "HeapDestroy"
+  ],
+  "0xbaa9e8": [
+    "KERNEL32.dll",
+    "HeapCreate"
+  ],
+  "0xbaa9ec": [
+    "KERNEL32.dll",
+    "VirtualFree"
+  ],
+  "0xbaa9f0": [
+    "KERNEL32.dll",
+    "RtlUnwind"
+  ],
+  "0xbaa9f4": [
+    "KERNEL32.dll",
+    "WriteFile"
+  ],
+  "0xbaa9f8": [
+    "KERNEL32.dll",
+    "VirtualAlloc"
+  ],
+  "0xbaa9fc": [
+    "KERNEL32.dll",
+    "IsBadWritePtr"
+  ],
+  "0xbaaa00": [
+    "KERNEL32.dll",
+    "ReadFile"
+  ],
+  "0xbaaa04": [
+    "KERNEL32.dll",
+    "SetFilePointer"
+  ],
+  "0xbaaa08": [
+    "KERNEL32.dll",
+    "SetStdHandle"
+  ],
+  "0xbaaa0c": [
+    "KERNEL32.dll",
+    "Sleep"
+  ],
+  "0xbaaa10": [
+    "KERNEL32.dll",
+    "MultiByteToWideChar"
+  ],
+  "0xbaaa14": [
+    "KERNEL32.dll",
+    "LCMapStringA"
+  ],
+  "0xbaaa18": [
+    "KERNEL32.dll",
+    "LCMapStringW"
+  ],
+  "0xbaaa1c": [
+    "KERNEL32.dll",
+    "IsBadReadPtr"
+  ],
+  "0xbaaa20": [
+    "KERNEL32.dll",
+    "IsBadCodePtr"
+  ],
+  "0xbaaa24": [
+    "KERNEL32.dll",
+    "OutputDebugStringA"
+  ],
+  "0xbaaa28": [
+    "KERNEL32.dll",
+    "GetACP"
+  ],
+  "0xbaaa2c": [
+    "KERNEL32.dll",
+    "GetOEMCP"
+  ],
+  "0xbaaa30": [
+    "KERNEL32.dll",
+    "LoadLibraryA"
+  ],
+  "0xbaaa34": [
+    "KERNEL32.dll",
+    "FlushFileBuffers"
+  ],
+  "0xbaaa38": [
+    "KERNEL32.dll",
+    "CompareStringA"
+  ],
+  "0xbaaa3c": [
+    "KERNEL32.dll",
+    "CompareStringW"
+  ],
+  "0xbaaa40": [
+    "KERNEL32.dll",
+    "SetEnvironmentVariableA"
+  ],
+  "0xbaaa44": [
+    "KERNEL32.dll",
+    "GetStringTypeA"
+  ],
+  "0xbaaa48": [
+    "KERNEL32.dll",
+    "GetStringTypeW"
+  ],
+  "0xbaaa4c": [
+    "KERNEL32.dll",
+    "CreateFileA"
+  ],
+  "0xbaaa50": [
+    "KERNEL32.dll",
+    "IsValidLocale"
+  ],
+  "0xbaaa54": [
+    "KERNEL32.dll",
+    "IsValidCodePage"
+  ],
+  "0xbaaa58": [
+    "KERNEL32.dll",
+    "GetLocaleInfoA"
+  ],
+  "0xbaaa5c": [
+    "KERNEL32.dll",
+    "EnumSystemLocalesA"
+  ],
+  "0xbaaa60": [
+    "KERNEL32.dll",
+    "GetUserDefaultLCID"
+  ],
+  "0xbaaa64": [
+    "KERNEL32.dll",
+    "GetVersionExA"
+  ],
+  "0xbaaa68": [
+    "KERNEL32.dll",
+    "GetExitCodeProcess"
+  ],
+  "0xbaaa6c": [
+    "KERNEL32.dll",
+    "WaitForSingleObject"
+  ],
+  "0xbaaa70": [
+    "KERNEL32.dll",
+    "CreateProcessA"
+  ],
+  "0xbaaa74": [
+    "KERNEL32.dll",
+    "SetEndOfFile"
+  ],
+  "0xbaaa78": [
+    "KERNEL32.dll",
+    "GetLocaleInfoW"
+  ],
+  "0xbaaa7c": [
+    "KERNEL32.dll",
+    "SetUnhandledExceptionFilter"
+  ],
+  "0xbaaa80": [
+    "KERNEL32.dll",
+    "HeapReAlloc"
+  ],
+  "0xbaaa84": [
+    "KERNEL32.dll",
+    "FileTimeToSystemTime"
+  ],
+  "0xbaaa88": [
+    "KERNEL32.dll",
+    "GetCPInfo"
+  ],
+  "0xbaaa8c": [
+    "KERNEL32.dll",
+    "TerminateThread"
+  ],
+  "0xbaaa90": [
+    "KERNEL32.dll",
+    "SuspendThread"
+  ],
+  "0xbaaa94": [
+    "KERNEL32.dll",
+    "CreateThread"
+  ],
+  "0xbaaa98": [
+    "KERNEL32.dll",
+    "ResumeThread"
+  ],
+  "0xbaaa9c": [
+    "KERNEL32.dll",
+    "SleepEx"
+  ],
+  "0xbaaaa0": [
+    "KERNEL32.dll",
+    "SetThreadPriority"
+  ],
+  "0xbaab28": [
+    "USER32.dll",
+    "ReleaseCapture"
+  ],
+  "0xbaab2c": [
+    "USER32.dll",
+    "SetCursorPos"
+  ],
+  "0xbaab30": [
+    "USER32.dll",
+    "ClientToScreen"
+  ],
+  "0xbaab34": [
+    "USER32.dll",
+    "SetCursor"
+  ],
+  "0xbaab38": [
+    "USER32.dll",
+    "IsDialogMessageA"
+  ],
+  "0xbaab3c": [
+    "USER32.dll",
+    "SendDlgItemMessageA"
+  ],
+  "0xbaab40": [
+    "USER32.dll",
+    "LoadCursorA"
+  ],
+  "0xbaab44": [
+    "USER32.dll",
+    "UnregisterClassA"
+  ],
+  "0xbaab48": [
+    "USER32.dll",
+    "InvalidateRect"
+  ],
+  "0xbaab4c": [
+    "USER32.dll",
+    "SetCapture"
+  ],
+  "0xbaab50": [
+    "USER32.dll",
+    "GetFocus"
+  ],
+  "0xbaab54": [
+    "USER32.dll",
+    "BeginPaint"
+  ],
+  "0xbaab58": [
+    "USER32.dll",
+    "ShowCursor"
+  ],
+  "0xbaab5c": [
+    "USER32.dll",
+    "GetWindowLongA"
+  ],
+  "0xbaab60": [
+    "USER32.dll",
+    "MoveWindow"
+  ],
+  "0xbaab64": [
+    "USER32.dll",
+    "GetWindowRect"
+  ],
+  "0xbaab68": [
+    "USER32.dll",
+    "GetDesktopWindow"
+  ],
+  "0xbaab6c": [
+    "USER32.dll",
+    "CreateDialogParamA"
+  ],
+  "0xbaab70": [
+    "USER32.dll",
+    "EndDialog"
+  ],
+  "0xbaab74": [
+    "USER32.dll",
+    "GetDlgItem"
+  ],
+  "0xbaab78": [
+    "USER32.dll",
+    "CheckDlgButton"
+  ],
+  "0xbaab7c": [
+    "USER32.dll",
+    "SetWindowLongA"
+  ],
+  "0xbaab80": [
+    "USER32.dll",
+    "EndPaint"
+  ],
+  "0xbaab84": [
+    "USER32.dll",
+    "LoadIconA"
+  ],
+  "0xbaab88": [
+    "USER32.dll",
+    "GetDlgItemTextA"
+  ],
+  "0xbaab8c": [
+    "USER32.dll",
+    "SetWindowPos"
+  ],
+  "0xbaab90": [
+    "USER32.dll",
+    "GetDoubleClickTime"
+  ],
+  "0xbaab94": [
+    "USER32.dll",
+    "GetKeyState"
+  ],
+  "0xbaab98": [
+    "USER32.dll",
+    "AdjustWindowRectEx"
+  ],
+  "0xbaab9c": [
+    "USER32.dll",
+    "GetMenu"
+  ],
+  "0xbaaba0": [
+    "USER32.dll",
+    "SystemParametersInfoA"
+  ],
+  "0xbaaba4": [
+    "USER32.dll",
+    "ReleaseDC"
+  ],
+  "0xbaaba8": [
+    "USER32.dll",
+    "GetDC"
+  ],
+  "0xbaabac": [
+    "USER32.dll",
+    "MapWindowPoints"
+  ],
+  "0xbaabb0": [
+    "USER32.dll",
+    "AdjustWindowRect"
+  ],
+  "0xbaabb4": [
+    "USER32.dll",
+    "UpdateWindow"
+  ],
+  "0xbaabb8": [
+    "USER32.dll",
+    "RegisterClassA"
+  ],
+  "0xbaabbc": [
+    "USER32.dll",
+    "MsgWaitForMultipleObjects"
+  ],
+  "0xbaabc0": [
+    "USER32.dll",
+    "GetAsyncKeyState"
+  ],
+  "0xbaabc4": [
+    "USER32.dll",
+    "wsprintfA"
+  ],
+  "0xbaabc8": [
+    "USER32.dll",
+    "SendMessageA"
+  ],
+  "0xbaabcc": [
+    "USER32.dll",
+    "FillRect"
+  ],
+  "0xbaabd0": [
+    "USER32.dll",
+    "CreateWindowExA"
+  ],
+  "0xbaabd4": [
+    "USER32.dll",
+    "ShowWindow"
+  ],
+  "0xbaabd8": [
+    "USER32.dll",
+    "SetFocus"
+  ],
+  "0xbaabdc": [
+    "USER32.dll",
+    "DestroyWindow"
+  ],
+  "0xbaabe0": [
+    "USER32.dll",
+    "GetClientRect"
+  ],
+  "0xbaabe4": [
+    "USER32.dll",
+    "DefWindowProcA"
+  ],
+  "0xbaabe8": [
+    "USER32.dll",
+    "CheckRadioButton"
+  ],
+  "0xbaabec": [
+    "USER32.dll",
+    "IsDlgButtonChecked"
+  ],
+  "0xbaabf0": [
+    "USER32.dll",
+    "SetDlgItemTextA"
+  ],
+  "0xbaabf4": [
+    "USER32.dll",
+    "MessageBoxA"
+  ],
+  "0xbaabf8": [
+    "USER32.dll",
+    "SetRect"
+  ],
+  "0xbaabfc": [
+    "USER32.dll",
+    "PeekMessageA"
+  ],
+  "0xbaac00": [
+    "USER32.dll",
+    "TranslateMessage"
+  ],
+  "0xbaac04": [
+    "USER32.dll",
+    "FindWindowA"
+  ],
+  "0xbaac08": [
+    "USER32.dll",
+    "SetActiveWindow"
+  ],
+  "0xbaac0c": [
+    "USER32.dll",
+    "SetForegroundWindow"
+  ],
+  "0xbaac10": [
+    "USER32.dll",
+    "PostQuitMessage"
+  ],
+  "0xbaac14": [
+    "USER32.dll",
+    "GetCursorPos"
+  ],
+  "0xbaac18": [
+    "USER32.dll",
+    "WindowFromPoint"
+  ],
+  "0xbaac1c": [
+    "USER32.dll",
+    "GetCapture"
+  ],
+  "0xbaac20": [
+    "USER32.dll",
+    "ScreenToClient"
+  ],
+  "0xbaac24": [
+    "USER32.dll",
+    "DispatchMessageA"
+  ],
+  "0xbaac28": [
+    "USER32.dll",
+    "CloseClipboard"
+  ],
+  "0xbaac2c": [
+    "USER32.dll",
+    "EmptyClipboard"
+  ],
+  "0xbaac30": [
+    "USER32.dll",
+    "GetClipboardData"
+  ],
+  "0xbaac34": [
+    "USER32.dll",
+    "OpenClipboard"
+  ],
+  "0xbaac38": [
+    "USER32.dll",
+    "SetClipboardData"
+  ],
+  "0xbaac9c": [
+    "WINMM.dll",
+    "timeGetTime"
+  ],
+  "0xbaaccc": [
+    "comdlg32.dll",
+    "ChooseFontA"
+  ],
+  "0xbaacd0": [
+    "comdlg32.dll",
+    "GetSaveFileNameA"
+  ],
+  "0xbaad00": [
+    "ole32.dll",
+    "CoUninitialize"
+  ],
+  "0xbaad04": [
+    "ole32.dll",
+    "CoInitialize"
+  ],
+  "0xbaad08": [
+    "ole32.dll",
+    "CoCreateInstance"
+  ]
+}
